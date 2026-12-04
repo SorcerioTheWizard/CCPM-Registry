@@ -1,0 +1,15 @@
+{
+    "$schema": "../../../schemas/package.schema.json",
+    "name": "pinestore/stockpile",
+    "description": "Stockpile - Turn a wall of chests into one searchable storage system",
+    "author": "yafuce",
+    "tags": [
+        "utility"
+    ],
+    "repository": "https://gitlab.com/MintTee/Stockpile",
+    "origin": {
+        "source": "pinestore",
+        "id": "285",
+        "url": "https://pinestore.cc/projects/285/stockpile"
+    }
+}
