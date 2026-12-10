@@ -1,0 +1,15 @@
+{
+    "$schema": "../../../schemas/package.schema.json",
+    "name": "pinestore/settings-gui",
+    "description": "A graphical program to modify the computer's settings.",
+    "author": "Ving",
+    "tags": [
+        "utility"
+    ],
+    "repository": "https://codeberg.org/sillygoober123/luaGarbage/raw/branch/main/computercraft/projects/plan9k/components/settings.lua",
+    "origin": {
+        "source": "pinestore",
+        "id": "283",
+        "url": "https://pinestore.cc/projects/283/settings-gui"
+    }
+}
