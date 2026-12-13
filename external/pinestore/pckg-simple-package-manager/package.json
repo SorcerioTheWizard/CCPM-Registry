@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schemas/package.schema.json",
+    "name": "pinestore/pckg-simple-package-manager",
+    "description": "Simple package manager to install tools you need easily and fast without leaving craft-os",
+    "author": "Bluescreen ( cardboard os dev )",
+    "tags": [
+        "library",
+        "pocket",
+        "utility"
+    ],
+    "repository": "https://github.com/Bluescreen-yt/pckg-cct",
+    "origin": {
+        "source": "pinestore",
+        "id": "216",
+        "url": "https://pinestore.cc/projects/216/pckg-simple-package-manager"
+    }
+}
