@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schemas/package.schema.json",
+    "name": "pinestore/pckg",
+    "description": "simple package manager for copmutercraft",
+    "author": "Bluescreen ( cardboard os dev )",
+    "tags": [
+        "pocket",
+        "library",
+        "utility"
+    ],
+    "repository": "https://github.com/Bluescreen-yt/pckg-cct",
+    "origin": {
+        "source": "pinestore",
+        "id": "288",
+        "url": "https://pinestore.cc/projects/288/pckg"
+    }
+}
