@@ -1,0 +1,16 @@
+{
+    "$schema": "../../../schemas/package.schema.json",
+    "name": "pinestore/cc-icons",
+    "description": "CC: Icons",
+    "author": "Tom",
+    "tags": [
+        "utility",
+        "mod"
+    ],
+    "repository": "https://github.com/tiktop101/CC-Icons",
+    "origin": {
+        "source": "pinestore",
+        "id": "291",
+        "url": "https://pinestore.cc/projects/291/cc-icons"
+    }
+}
